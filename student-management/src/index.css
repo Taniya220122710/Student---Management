@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root {
+  --brand: 31 64 255; /* blue-600 */
+}
+
+body { @apply text-gray-800; }
+
+.container-page { @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8; }
+.card { @apply bg-white rounded-2xl shadow-soft; }
+.btn { @apply inline-flex items-center justify-center rounded-xl px-4 py-2 font-medium transition; }
+.btn-primary { @apply btn bg-blue-600 text-white hover:bg-blue-700; }
+.input { @apply w-full rounded-xl border border-gray-200 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500; }
+.select { @apply input bg-white; }
+.label { @apply text-sm font-medium text-gray-700; }
+.table { @apply w-full text-left; }
+.th { @apply text-xs font-semibold uppercase tracking-wider text-gray-500 py-3 border-b; }
+.td { @apply py-3 border-b; }
